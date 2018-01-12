@@ -14,7 +14,7 @@ if __name__ == "__main__":  #程序运行入口
     weburl = "http://apic.in/"
     webheaders = {'User-Agent':'Mozilla/5.0 (Windows NT 10.0; WOW64; rv:57.0) Gecko/20100101 Firefox/57.0'}
     req = urllib.request.Request(url=weburl, headers=webheaders)  #构造请求报头
-    webpage = urllib.request.urlopen(req)  #发送请求报头
+    webpage = urllib.request.urlopen(req)  #发送请求报头``
     contentBytes = webpage.read()
     for link, t in set(re.findall(r'(http:[^\s]*?(jpg|png|gif))', str(contentBytes))):  #正则表达式查找所有的图片
         print(link)
